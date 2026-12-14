@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>ExtremeTexasHoldem</RootNamespace>
+    <AssemblyName>ExtremeTexasHoldem</AssemblyName>
+    <Version>1.1.0</Version>
+    <Product>Extreme Texas Hold'em</Product>
+    <Description>Extreme Texas Hold'em (по правилам Evolution / Ultimate Texas Hold'em) — Windows Forms</Description>
+    <AssemblyTitle>Extreme Texas Hold'em</AssemblyTitle>
+    <ApplicationIcon>Resources\app.ico</ApplicationIcon>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <!-- Сборка из CI/Linux: разрешаем таргетинг Windows, на Windows это свойство не мешает -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\*.jpg" />
+    <EmbeddedResource Include="Resources\*.wav" />
+    <EmbeddedResource Include="Resources\king.png" />
+    <EmbeddedResource Include="Resources\Cards\*.png" />
+    <EmbeddedResource Include="Resources\CardsSeasons\*.png" />
+    <EmbeddedResource Include="Resources\Scene\*.png" />
+  </ItemGroup>
+    
+
+</Project>

@@ -1,0 +1,14 @@
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\bin\Debug\net10.0-windows\ExtremeTexasHoldem.exe
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\bin\Debug\net10.0-windows\ExtremeTexasHoldem.deps.json
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\bin\Debug\net10.0-windows\ExtremeTexasHoldem.runtimeconfig.json
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\bin\Debug\net10.0-windows\ExtremeTexasHoldem.dll
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\bin\Debug\net10.0-windows\ExtremeTexasHoldem.pdb
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\ExtremeTexasHoldem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\ExtremeTexasHoldem.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\ExtremeTexasHoldem.AssemblyInfo.cs
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\ExtremeTexasHoldem.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\ExtremeTexasHoldem.dll
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\refint\ExtremeTexasHoldem.dll
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\ExtremeTexasHoldem.pdb
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\ExtremeTexasHoldem.genruntimeconfig.cache
+C:\Users\User\Downloads\ExtremeTexasHoldem_исходники\ExtremeTexasHoldem\ExtremeTexasHoldem\obj\Debug\net10.0-windows\ref\ExtremeTexasHoldem.dll
